@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>QBuild-AI tests</title>
+<style>body{font:14px/1.7 system-ui;margin:2rem;max-width:960px}h1{font-size:1.3rem}#summary{font-weight:700;margin:1rem 0}button{padding:.5rem 1rem;font:inherit}</style></head>
+<body><h1>QBuild-AI in-browser tests</h1><p>Runs against an in-memory database; your real app data is not touched.</p>
+<button onclick="runAll()">Run tests</button><div id="summary"></div><div id="out"></div>
+<script src="../js/data.js"></script><script src="../js/sandbox.js"></script><script src="../js/provider.js"></script><script src="../js/tokens.js"></script>
+<script src="../js/scoring.js"></script><script src="../js/workflow.js"></script><script src="../js/seed.js"></script><script src="../js/xlsx.js"></script><script src="tests.js"></script>
+<script>if (location.hash === '#auto') window.addEventListener('load', () => runAll());</script></body></html>
